@@ -1,0 +1,1 @@
+<span class="date">{{ include.body | strip_html | normalize_whitespace | remove: ' ' | remove: '　' | remove: '&nbsp;' | replace: '&amp;', '&' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | size }}字</span>
