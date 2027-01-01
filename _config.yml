@@ -18,6 +18,9 @@ url:
 # 那么就写成 "/repository-name"
 baseurl: /dreamboat
 
+# 按北京时间判断文章的发布日期
+timezone: Asia/Shanghai
+
 
 #
 # 下面的设定都是可选的
